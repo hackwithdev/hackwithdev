@@ -172,6 +172,7 @@
 
 ---
 
+<!--
 <h3 align="center">< Certifications ></h3>
 
 <div align = "center" align-items ="center">
@@ -195,6 +196,7 @@
 </table>
 
 </div>
+-->
 
 <!--
 > ### Programming Languages
@@ -214,6 +216,7 @@
 
 -->
 
+<!--
 <h2 align="center">< repos ></h2>
 <table align="center" width="100%">
   <tr>
@@ -223,9 +226,9 @@
   </tr>
 
 </table>
+-->
 
-
-
+<!--
 <h2 align="center">< socials ></h2>
 <div align="center">
     
@@ -236,6 +239,7 @@
 <a href="google.com"> <img width="64" height="64" alt="icons8-website-64" src="https://github.com/user-attachments/assets/a46706bb-e643-489d-83e3-ff37f3a8bfc8" /> </a>
 
 </div>
+-->
 
 <!--
 <a href="https://www.gitanimals.org/en_US?utm_medium=image&utm_source=d3vdebug&utm_content=farm">
@@ -253,10 +257,10 @@
 <div align ="center">
     
   ![](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=d3vdebug&theme=zenburn)
-  ![](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=d3vdebug&theme=zenburn&utcOffset=8)
-  ![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=d3vdebug&theme=zenburn)
-  ![](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=d3vdebug&theme=zenburn)
-  ![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=d3vdebug&theme=zenburn)
+  ![](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=hackwithdev&theme=zenburn&utcOffset=8)
+  ![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=hackwithdev&theme=zenburn)
+  ![](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=hackwithdev&theme=zenburn)
+  ![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hackwithdev&theme=zenburn)
   
 </div>
 
